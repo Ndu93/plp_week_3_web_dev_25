@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>week 3 web development</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Tech<span class="highlight">Insights</span></h1>
+      <p class="tagline">Where Code Meets Creativity</p>
+    </header>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Tutorials</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="content-container">
+      <main class="blog-main">
+        <section class="featured-post">
+          <article class="post-card">
+            <div class="post-header">
+              <span class="post-category">CSS Fundamentals</span>
+              <h2 class="post-title">Box Model</h2>
+              <div class="post-meta">
+                <span class="author">By Sarah Developer</span>
+                <span class="date">august 12, 2025</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <p class="post-intro">
+                The CSS Box Model is the foundation of web layout. Understanding
+                how margin, padding, and borders interact is crucial for
+                creating precise designs.
+              </p>
+
+              <p>
+                Every element in web design is a rectangular box. The box model
+                describes how these boxes are sized and spaced:
+              </p>
+
+              <ul class="box-model-list">
+                <li><strong>Content</strong>: The actual content of the box</li>
+                <li>
+                  <strong>Padding</strong>: Clears an area around the content
+                </li>
+                <li><strong>Border</strong>: Goes around the padding</li>
+                <li>
+                  <strong>Margin</strong>: Clears an area outside the border
+                </li>
+              </ul>
+
+              <div class="demo-box">
+                <div class="margin-box">
+                  Margin
+                  <div class="border-box">
+                    Border
+                    <div class="padding-box">
+                      Padding
+                      <div class="content-box">Content</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="read-more">Continue Reading</button>
+          </article>
+        </section>
+
+        <section class="recent-posts">
+          <h2 class="section-title">Recent Articles</h2>
+          <div class="post-grid">
+            <article class="post-card small">
+              <h3 class="post-title">Flexbox</h3>
+              <p class="post-excerpt">
+                When to use each layout system and how they complement each
+                other in modern web design.
+              </p>
+              <button class="read-more btn-small">Read</button>
+            </article>
+
+            <article class="post-card small">
+              <h3 class="post-title">CSS Variables</h3>
+              <p class="post-excerpt">
+                How to use CSS custom properties to create more maintainable
+                stylesheets.
+              </p>
+              <button class="read-more btn-small">Read</button>
+            </article>
+
+            <article class="post-card small">
+              <h3 class="post-title">Responsive Images</h3>
+              <p class="post-excerpt">
+                Techniques for serving optimized images across different
+                devices.
+              </p>
+              <button class="read-more btn-small">Read</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="button-showcase">
+          <h2 class="section-title">Button Styles</h2>
+          <div class="button-grid">
+            <button class="primary-btn">Primary</button>
+            <button class="secondary-btn">Secondary</button>
+            <button class="success-btn">Success</button>
+            <button class="danger-btn">Danger</button>
+            <button class="outline-btn">Outline</button>
+
+            <button class="primary-btn btn-small">Small</button>
+            <button class="primary-btn btn-large">Large</button>
+
+            <button class="primary-btn icon-btn">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+              Icon Button
+            </button>
+
+            <button class="fab primary-btn">+</button>
+
+            <div class="btn-group">
+              <button class="primary-btn">Left</button>
+              <button class="primary-btn">Middle</button>
+              <button class="primary-btn">Right</button>
+            </div>
+
+            <button class="primary-btn btn-ripple">Ripple Effect</button>
+            <button class="primary-btn btn-disabled">Disabled</button>
+          </div>
+        </section>
+      </main>
+
+      <aside class="blog-sidebar">
+        <div class="sidebar-widget">
+          <h3 class="widget-title">About Me</h3>
+          <div class="author-bio">
+            <div class="author-avatar"></div>
+            <p class="author-description">
+              Front-end developer with a passion for teaching web technologies.
+              I love breaking down complex concepts into digestible tutorials.
+            </p>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="widget-title">Newsletter</h3>
+          <form class="newsletter-form">
+            <p class="form-text">
+              Get the latest tutorials straight to your inbox!
+            </p>
+            <input
+              type="email"
+              placeholder="Your email address"
+              class="form-input"
+            />
+            <button type="submit" class="subscribe-btn">Subscribe</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p class="copyright">&copy; 2023 TechInsights. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">GitHub</a>
+          <a href="#" class="social-link">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
